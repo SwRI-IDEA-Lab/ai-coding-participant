@@ -12,7 +12,7 @@ The numbers are starting estimates. Treat them as guidance, and tell the partici
 | Work loops: plan a step, implement it, check the report | 2 to 4 loops of about 1 hour |
 | Audit and fixes | 1 hour |
 
-The first visible result must be reachable in the first 90 minutes of loop time.
+The first visible result must come from the first loop and be reachable in the first 90 minutes of loop time.
 
 ## Computer: how big can each run be?
 

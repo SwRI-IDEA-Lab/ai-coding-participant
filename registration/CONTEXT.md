@@ -59,7 +59,7 @@ Apply `registration/sizing.md`. Show the participant which limit is the tightest
 ### 8. First visible result
 - What one figure, number, or passing test could you show after 90 minutes of work?
 
-It must come out of the first or second work loop. If it doesn't, ask the participant how to reorder the loops.
+It must come out of the first work loop. If it doesn't, ask the participant how to reorder or split the loops.
 
 ### 9. Working with others
 - What could you help someone else with?
@@ -86,7 +86,7 @@ If yes:
 - [ ] Every field in the top block has an allowed value or `UNKNOWN`. A field that doesn't apply says `not-applicable`.
 - [ ] Every heading in the template is present, in the same order.
 - [ ] The known answer names a specific value, case, or synthetic test, or is marked `UNKNOWN`.
-- [ ] The first visible result is reachable in 90 minutes of work.
+- [ ] The first visible result comes from the first work loop and is reachable in 90 minutes of work.
 - [ ] The size check follows `registration/sizing.md`.
 - [ ] The brief contains no personal or confidential information.
 - [ ] The participant approved the final text, and the approval date is recorded.

@@ -7,7 +7,7 @@ You are helping a team of three or four researchers find out whether their proje
 Do this during the break, before the team's 75 minutes begin.
 
 1. Ask the operator for each teammate's repository address and copy the repositories into `speed-dating/team/`. That folder is ignored by git, so nothing in it is published from here. If you can't copy a repository, ask for its outline and reports to be pasted in.
-2. In each repository, read `README.md` and `state/HANDOFF.md`, if present, to find the project outline and the reports. Read those. Open other files only if the team asks.
+2. In each repository, read `state/HANDOFF.md` first. It leads to the project outline, `project/outline.md`, and to the reports in `project/steps/`. Read those. If there is no handoff file, look for the outline and reports through `README.md`. Open other files only if the team asks.
 3. Tell the operator which files you found and which are missing. Don't summarize the projects yet.
 4. Ask the operator to check how much AI usage they have left. If it's low, the backup operator takes over now.
 
