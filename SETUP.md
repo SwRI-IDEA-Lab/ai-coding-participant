@@ -33,7 +33,7 @@ Some assistants change files without asking first. While you are learning, choos
 
 1. Sign in to GitHub and open [this repository](https://github.com/SwRI-IDEA-Lab/ai-coding-participant).
 2. Click **Use this template**, then **Create a new repository**.
-3. Choose your own account as the owner, give the copy a name, and set it to **private**. If you join the speed dating, you can make it public on the day.
+3. Choose your own account as the owner, give the copy a name, and set it to **private**.
 4. Click **Create repository from template**.
 
 The copy is yours: you can save your work to it, and nothing you do there changes the original.
@@ -45,6 +45,8 @@ The copy is yours: you can save your work to it, and nothing you do there change
 **Where your work goes:** everything for your project goes in a folder named `project/` inside your copy. If you are extending existing code, copy the relevant part there. You don't need to do this to register.
 
 **Before the workshop,** make a fresh copy the same way, because the kit may change after you register. Bring your `my-brief.md` over to its `registration/` folder.
+
+**If you join the speed dating,** make the copy you use at the workshop public before the afternoon break, so your team's assistant can read your outline and reports. On GitHub, open your copy's **Settings**, go to **Danger Zone** under **General**, and choose **Change visibility**. Everything in it becomes public, including earlier versions of your files, so never save anything confidential there. If you aren't allowed to publish your code, keep it private and invite your team's operator instead, under **Settings > Collaborators**.
 
 ## 4. Test it
 
