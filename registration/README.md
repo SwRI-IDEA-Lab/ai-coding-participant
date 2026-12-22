@@ -21,7 +21,7 @@ We strongly recommend a paid AI plan. With a free plan, you will likely run out 
 
    > Read `registration/CONTEXT.md` and follow it.
 
-3. Answer the questions in your own words. Rough answers are fine, and so is "I don't know".
+3. Answer the questions in your own words. They are numbered, so you can reply by number. Rough answers are fine, and so is "I don't know".
 4. Read the finished brief and correct it. It should describe the project **you** want to do.
 
 If your assistant runs online, save the brief to your computer before you close the session. Online sessions may not keep it.
