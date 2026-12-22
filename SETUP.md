@@ -46,7 +46,7 @@ The copy is yours: you can save your work to it, and nothing you do there change
 
 **Before the workshop,** make a fresh copy the same way, because the kit may change after you register. Bring your `my-brief.md` over to its `registration/` folder.
 
-**If you join the speed dating,** make the copy you use at the workshop public before the afternoon break, so your team's assistant can read your outline and reports. On GitHub, open your copy's **Settings**, go to **Danger Zone** under **General**, and choose **Change visibility**. Everything in it becomes public, including earlier versions of your files, so never save anything confidential there. If you aren't allowed to publish your code, keep it private and invite your team's operator instead, under **Settings > Collaborators**.
+**If you join the proposal synergy session,** make the copy you use at the workshop public before the afternoon break, so your team's assistant can read your outline and reports. On GitHub, open your copy's **Settings**, go to **Danger Zone** under **General**, and choose **Change visibility**. Everything in it becomes public, including earlier versions of your files, so never save anything confidential there. If you aren't allowed to publish your code, keep it private and invite your team's operator instead, under **Settings > Collaborators**.
 
 ## 4. Test it
 
@@ -54,7 +54,7 @@ Open the repository's folder in your assistant, start a new session, and paste:
 
 > Don't change any files. List the folders in this repository. Then read `registration/CONTEXT.md` and tell me, in one sentence, which file it asks you to write.
 
-It passes if it lists `lightning-talk`, `registration`, `speed-dating`, `state`, and `work-loop`, and names `registration/my-brief.md`. If it can't see the files, check that you opened the repository's folder and not a single file.
+It passes if it lists `lightning-talk`, `proposal-synergy`, `registration`, `state`, and `work-loop`, and names `registration/my-brief.md`. If it can't see the files, check that you opened the repository's folder and not a single file.
 
 If you have never used this assistant for coding, spend an hour on something small from your own work before the workshop. You will learn how quickly you reach your plan's limits, and the brief asks about that.
 

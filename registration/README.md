@@ -21,7 +21,7 @@ We strongly recommend a paid AI plan. With a free plan, you will likely run out 
 
    > Read `registration/CONTEXT.md` and follow it.
 
-3. Answer the questions in your own words. Rough answers are fine, and so is "I don't know".
+3. Answer the questions in your own words. They are numbered, so you can reply by number. Rough answers are fine, and so is "I don't know".
 4. Read the finished brief and correct it. It should describe the project **you** want to do.
 
 If your assistant runs online, save the brief to your computer before you close the session. Online sessions may not keep it.
@@ -37,7 +37,7 @@ Registration closes on `[DATE]`. Only complete registrations, including the brie
 
 ## Who reads your brief
 
-The workshop organizers read it, with help from an AI assistant (Claude). They use it to check that your project fits the day and to suggest teams for the speed-dating exercise. If you join that exercise, your teammates see the summary you write for them.
+The workshop organizers read it, with help from an AI assistant (Claude). They use it to check that your project fits the day and to suggest teams for the proposal synergy session, an optional exercise in which three or four people look for a joint project. If you join that exercise, your teammates see the summary you write for them.
 
 Your answers also go to the company that provides your own AI assistant. Leave out anything confidential, proprietary, or export-controlled, and any unpublished idea you don't want to share.
 

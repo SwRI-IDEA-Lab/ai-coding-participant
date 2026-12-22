@@ -34,8 +34,8 @@ If the participant doesn't know the run time, ask for the size of one small case
 | `unknown` | Never used for an hour of coding | 2 |
 
 - The participant's experience with limits counts more than the plan's name.
-- If they offer to run the speed dating for their team, plan one loop fewer, to leave usage for the end of the day.
-- If their capacity is `low`, they shouldn't run the speed dating for their team. If it is `unknown`, suggest an hour of real use before the workshop.
+- If they offer to run the proposal synergy session for their team, plan one loop fewer, to leave usage for the end of the day.
+- If their capacity is `low`, they shouldn't run the proposal synergy session for their team. If it is `unknown`, suggest an hour of real use before the workshop.
 
 ## If the project is too big
 

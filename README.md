@@ -19,7 +19,7 @@ You can also attend without a project and follow the talks. In that case you don
 | [work-loop/](work-loop/) | During the workshop | Checked, documented steps of your project |
 | [state/](state/) | During the workshop and after | A record of where your project stands |
 | [lightning-talk/](lightning-talk/) | The days before, if you signed up for a talk | One slide and notes for a 2-minute talk |
-| [speed-dating/](speed-dating/) | In the afternoon, if you join a team | A one-page outline of a joint project |
+| [proposal-synergy/](proposal-synergy/) | In the afternoon, if you join a team | A one-page outline of a joint project |
 
 Your own work, including any existing code you bring, goes in a folder named `project/`.
 

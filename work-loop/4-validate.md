@@ -40,7 +40,7 @@ If the participant thinks the expected value itself was wrong, record that. Don'
 ## What this doesn't show
 ```
 
-Keep the first three sections readable in one minute. Your speed-dating team may read them.
+Keep the first three sections readable in one minute. Your proposal synergy team may read them.
 
 ## Done when
 
