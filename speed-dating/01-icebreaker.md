@@ -52,4 +52,4 @@ Questions that work for any topic:
 
 ---
 
-*Adapted from "Fast Friends: From Connection to a Useful Ask", a networking activity for pairs. The opening question comes from Aron et al. (1997), "The Experimental Generation of Interpersonal Closeness", Personality and Social Psychology Bulletin 23(4), 363-377. The consult round adapts Troika Consulting, a Liberating Structure by Henri Lipmanowicz and Keith McCandless. This short team version has not been studied.*
+*Adapted from "Fast Friends: From Connection to a Useful Ask", a networking activity for pairs. The opening question comes from Aron et al. (1997), "The Experimental Generation of Interpersonal Closeness", Personality and Social Psychology Bulletin 23(4), 363-377. The consult round adapts Troika Consulting, a Liberating Structure by Henri Lipmanowicz and Keith McCandless, shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). This short team version has not been studied.*

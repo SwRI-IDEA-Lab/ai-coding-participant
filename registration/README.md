@@ -6,6 +6,7 @@ You will leave this folder with a one-page project brief, `my-brief.md`. You nee
 
 ## Before you start
 
+- If you haven't set up your computer yet, follow [SETUP.md](../SETUP.md) first.
 - An AI assistant that can read and write files: Antigravity, Claude Code, Codex, or a Copilot online session. An editor such as VS Code, Cursor, or PyCharm is strongly recommended.
 - A copy of this repository that your assistant can open.
 - The computer you will use at the workshop, if possible.
