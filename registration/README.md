@@ -37,7 +37,7 @@ Registration closes on `[DATE]`. Only complete registrations, including the brie
 
 ## Who reads your brief
 
-The workshop organizers read it, with help from an AI assistant (Claude). They use it to check that your project fits the day and to suggest teams for speed dating, an optional exercise in which three or four people look for a joint project. If you join that exercise, your teammates see the summary you write for them.
+The workshop organizers read it, with help from an AI assistant (Claude). They use it to check that your project fits the day and to suggest teams for the proposal synergy session, an optional exercise in which three or four people look for a joint project. If you join that exercise, your teammates see the summary you write for them.
 
 Your answers also go to the company that provides your own AI assistant. Leave out anything confidential, proprietary, or export-controlled, and any unpublished idea you don't want to share.
 

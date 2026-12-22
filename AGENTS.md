@@ -15,7 +15,7 @@ This repository is a scientist's workspace for writing and checking scientific c
 | Audit the code of a step | `work-loop/audit-code.md` |
 | Audit the logic of a step | `work-loop/audit-logic.md` |
 | Prepare a lightning talk | `lightning-talk/CONTEXT.md` |
-| Run the speed dating for a team | `speed-dating/CONTEXT.md` |
+| Run the proposal synergy session for a team | `proposal-synergy/CONTEXT.md` |
 
 ## Rules
 

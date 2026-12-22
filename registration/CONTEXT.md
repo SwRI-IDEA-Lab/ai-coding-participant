@@ -103,11 +103,11 @@ It must come out of the first work loop. If it doesn't:
 
 **9.3** With more people and funding, what could this project become?
 
-### 10. Speed dating
+### 10. Proposal synergy session
 
-Give this explanation before 10.1. Don't assume that the participant knows what speed dating means here, and don't shorten it:
+Give this explanation before 10.1. Don't assume that the participant knows what the proposal synergy session is, and don't shorten it:
 
-> Speed dating is an optional 75-minute exercise at the end of the workshop. The organizers use the briefs to suggest teams of three or four people whose projects might fit together. Each team does a short icebreaker, looks at how its projects could combine, and drafts a one-page outline of a joint project that could grow into a proposal. "No good fit" is a fine result too.
+> The proposal synergy session is an optional 75-minute exercise at the end of the workshop. The organizers use the briefs to suggest teams of three or four people whose projects might fit together. Each team does a short icebreaker, looks at how its projects could combine, and drafts a one-page outline of a joint project that could grow into a proposal. "No good fit" is a fine result too.
 >
 > Joining means putting your workshop project in a public GitHub repository, so that your team can use your outline and reports. If you can't publish your code, you can invite your team's operator to a private repository instead. If you'd rather not share, you can keep working on your own project during that time.
 
@@ -123,7 +123,7 @@ Then explain the operator:
 
 **10.3** Could you be the operator for your team?
 
-If they ask for more detail, answer from `speed-dating/CONTEXT.md`. If their `ai_capacity` is `low`, skip the operator explanation and 10.3, and record `join`.
+If they ask for more detail, answer from `proposal-synergy/CONTEXT.md`. If their `ai_capacity` is `low`, skip the operator explanation and 10.3, and record `join`.
 
 ### 11. Read-back
 1. Ask **11.1**: Without looking at my notes, how would you explain your project in two or three sentences? If this differs from your notes, ask which version is right.
