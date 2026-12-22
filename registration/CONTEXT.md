@@ -105,7 +105,11 @@ It must come out of the first work loop. If it doesn't:
 
 ### 10. Speed dating
 
-Explain: "In the afternoon, small teams look for a joint project that could become a proposal. Joining means putting your workshop project in a public GitHub repository, so that your team's assistant can read your outline and reports. If you can't publish your code, you can invite your team's operator to a private repository instead. If you'd rather not share, you can keep working on your own project."
+Give this explanation before 10.1. Don't assume that the participant knows what speed dating means here, and don't shorten it:
+
+> Speed dating is an optional 75-minute exercise at the end of the workshop. The organizers use the briefs to suggest teams of three or four people whose projects might fit together. Each team does a short icebreaker, looks at how its projects could combine, and drafts a one-page outline of a joint project that could grow into a proposal. "No good fit" is a fine result too.
+>
+> Joining means putting your workshop project in a public GitHub repository, so that your team can use your outline and reports. If you can't publish your code, you can invite your team's operator to a private repository instead. If you'd rather not share, you can keep working on your own project during that time.
 
 **10.1** Do you want to join?
 
@@ -113,7 +117,13 @@ If yes:
 
 **10.2** Write two sentences about your project for your teammates.
 
-**10.3** One person runs the exercise on their assistant for the whole team. Could that be you?
+Then explain the operator:
+
+> Each team works through the exercise with one AI assistant, on one shared screen. The operator is the teammate who runs it: they open the teammates' repositories in their assistant, type what the team says, and send everyone the outline at the end. The operator doesn't lead the team or decide for it. They need enough AI usage left at the end of the day, so a paid plan helps.
+
+**10.3** Could you be the operator for your team?
+
+If they ask for more detail, answer from `speed-dating/CONTEXT.md`. If their `ai_capacity` is `low`, skip the operator explanation and 10.3, and record `join`.
 
 ### 11. Read-back
 1. Ask **11.1**: Without looking at my notes, how would you explain your project in two or three sentences? If this differs from your notes, ask which version is right.

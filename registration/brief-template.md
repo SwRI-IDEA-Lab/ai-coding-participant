@@ -19,7 +19,7 @@ free_disk_gb:
 data_ready:              # yes | partly | no
 loops_planned:           # 1 | 2 | 3 | 4
 size_check:              # fits | fits-after-cuts | needs-help
-speed_dating:            # no | join | join-and-can-run
+speed_dating:            # no | join | join-and-can-run (can be the team's operator)
 approved_on:             # YYYY-MM-DD, when the participant approves the final text
 ---
 
