@@ -6,7 +6,7 @@ The kit is a set of plain text files. They tell your assistant what to read, wha
 
 ## Start here
 
-1. **Set up:** follow [SETUP.md](SETUP.md), about 30 minutes if you are starting from nothing.
+1. **Set up:** follow [SETUP.md](SETUP.md) to prepare your assistant and make your own copy of this repository, about 30 minutes if you are starting from nothing.
 2. **Register your project:** follow [registration/README.md](registration/README.md), about 30 minutes. Your assistant interviews you and writes the one-page brief that you submit, `registration/my-brief.md`.
 
 You can also attend without a project and follow the talks. In that case you don't need this kit.
@@ -19,11 +19,11 @@ You can also attend without a project and follow the talks. In that case you don
 | [lightning-talk/](lightning-talk/) | The days before, if you signed up for a talk | One slide and notes for a 2-minute talk |
 | [speed-dating/](speed-dating/) | In the afternoon, if you join a team | A one-page outline of a joint project |
 
-The files for working on your project during the day will be added before the workshop.
+The files for working on your project during the day will be added before the workshop. Your own work, including any existing code you bring, goes in a folder named `project/`.
 
 ## How it works
 
-Each folder has a `CONTEXT.md`, which is written for your assistant. To start an activity, open this repository in your assistant, begin a new session, and paste:
+Each folder has a `CONTEXT.md`, which is written for your assistant. To start an activity, open your copy of this repository in your assistant, begin a new session, and paste:
 
 > Read `<folder>/CONTEXT.md` and follow it.
 

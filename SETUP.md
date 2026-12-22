@@ -12,7 +12,7 @@ We strongly recommend an editor, so you can see and check every file your assist
 
 - **Editor:** [VS Code](https://code.visualstudio.com/), Cursor, or PyCharm. If you have no preference, use VS Code.
 - **Git:** install it from [git-scm.com](https://git-scm.com/downloads).
-- **GitHub account:** create one at [github.com](https://github.com/) if you want to join the speed dating or use an online assistant.
+- **GitHub account:** create a free one at [github.com](https://github.com/). You need it to make your own copy of this repository.
 
 You also need whatever your own project uses, such as Python and its packages.
 
@@ -29,17 +29,22 @@ Choose one. A paid plan is strongly recommended, because a free plan will likely
 
 Some assistants change files without asking first. While you are learning, choose the mode that asks for your approval.
 
-## 3. Get a copy of this repository
+## 3. Make your own copy of this repository
 
-**On your computer (recommended).** In VS Code, open the Command Palette (`Ctrl+Shift+P`, or `Cmd+Shift+P` on a Mac), run **Git: Clone**, and paste:
+1. Sign in to GitHub and open [this repository](https://github.com/SwRI-IDEA-Lab/ai-coding-participant).
+2. Click **Use this template**, then **Create a new repository**.
+3. Choose your own account as the owner, give the copy a name, and set it to **private**. If you join the speed dating, you can make it public on the day.
+4. Click **Create repository from template**.
 
-```
-https://github.com/SwRI-IDEA-Lab/ai-coding-participant.git
-```
+The copy is yours: you can save your work to it, and nothing you do there changes the original.
 
-Choose where to save it, then open the folder. In a terminal, `git clone` with the same address does the same thing. Without Git, use **Code > Download ZIP** on the GitHub page.
+**Using an online assistant?** Point it at your copy, and go to step 4.
 
-**For an online assistant.** You need your own copy on GitHub. Use [Import repository](https://docs.github.com/en/migrations/importing-source-code/using-github-importer/importing-a-repository-with-github-importer) with the address above and set the new copy to **private**. A fork of a public repository is always public.
+**Working on your computer (recommended)?** Download your copy. In VS Code, open the Command Palette (`Ctrl+Shift+P`, or `Cmd+Shift+P` on a Mac), run **Git: Clone**, and choose your copy from the list. Sign in to GitHub if VS Code asks. Choose where to save it, then open the folder.
+
+**Where your work goes:** everything for your project goes in a folder named `project/` inside your copy. If you are extending existing code, copy the relevant part there. You don't need to do this to register.
+
+**Before the workshop,** make a fresh copy the same way, because the kit may change after you register. Bring your `my-brief.md` over to its `registration/` folder.
 
 ## 4. Test it
 
