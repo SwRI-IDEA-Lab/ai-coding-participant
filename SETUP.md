@@ -52,7 +52,7 @@ Open the repository's folder in your assistant, start a new session, and paste:
 
 > Don't change any files. List the folders in this repository. Then read `registration/CONTEXT.md` and tell me, in one sentence, which file it asks you to write.
 
-It passes if it lists `lightning-talk`, `registration`, and `speed-dating`, and names `registration/my-brief.md`. If it can't see the files, check that you opened the repository's folder and not a single file.
+It passes if it lists `lightning-talk`, `registration`, `speed-dating`, `state`, and `work-loop`, and names `registration/my-brief.md`. If it can't see the files, check that you opened the repository's folder and not a single file.
 
 If you have never used this assistant for coding, spend an hour on something small from your own work before the workshop. You will learn how quickly you reach your plan's limits, and the brief asks about that.
 
