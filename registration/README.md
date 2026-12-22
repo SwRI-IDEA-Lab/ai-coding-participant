@@ -35,6 +35,8 @@ Your hands-on registration is complete only when we receive your brief.
 
 Registration closes on `[DATE]`. Only complete registrations, including the brief, count as hands-on. You can also attend without a project and follow the talks.
 
+**Optional, once your brief is in:** see how other sciences solve problems shaped like yours. Follow [other-fields/CONTEXT.md](../other-fields/CONTEXT.md), about 45 minutes.
+
 ## Who reads your brief
 
 The workshop organizers read it, with help from an AI assistant (Claude). They use it to check that your project fits the day and to suggest teams for the proposal synergy session, an optional exercise in which three or four people look for a joint project. If you join that exercise, your teammates see the summary you write for them.
