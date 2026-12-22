@@ -76,7 +76,7 @@ If the five lines come out nearly empty, or describe routine work such as readin
 
 ### 3. Choose fields (5 min)
 
-Propose five or six fields. For each one, say which part of the five lines it shares. If the participant's own guess fits, include it and say that it was theirs. Don't rank them.
+Propose five or six fields. Other areas of astronomy count. For each one, say which part of the five lines it shares. If the participant's own guess fits, include it and say that it was theirs. Don't rank them.
 
 **Stop.** The participant picks two or three.
 
@@ -84,7 +84,7 @@ Propose five or six fields. For each one, say which part of the five lines it sh
 
 Fill in the brackets and show the full prompt:
 
-> Find how fields outside heliophysics, space physics and astronomy solve this problem: [the five lines]. Search only these fields: [two or three]. For each one, give the standard method, the original paper and one later evaluation or critique. State which of my assumptions the method shares and which it breaks. Say what it can't identify or correct. Include at least one method that looks suitable but would fail here, and explain why. Link every claim about a source. Label your own reasoning as "derived", and anything you couldn't open as "unverified". If a field has nothing useful, say so. Keep it under 1,500 words.
+> Find how fields outside heliophysics and space physics solve this problem: [the five lines]. Search only these fields: [two or three]. For each one, give the standard method, the original paper and one later evaluation or critique. State which of my assumptions the method shares and which it breaks. Say what it can't identify or correct. Include at least one method that looks suitable but would fail here, and explain why. Link every claim about a source. Label your own reasoning as "derived", and anything you couldn't open as "unverified". If a field has nothing useful, say so. Keep it under 1,500 words.
 
 **Stop.** Ask the participant to approve the prompt and choose a route.
 
