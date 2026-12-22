@@ -5,7 +5,7 @@
 
 | | |
 |---|---|
-| **Inputs** | `registration/my-brief.md` |
+| **Inputs** | `registration/my-brief.md`; `project/ideas-from-other-fields.md`, if it exists |
 | **Output** | `project/outline.md` |
 | **Don't** | Write code |
 
@@ -18,12 +18,13 @@
    - What is most likely to go wrong?
 3. **Test the known answer.** Ask whether it could still come out right if the code were wrong. If so, help the participant find a stricter one. If there is none, plan a test on synthetic data with a known input.
 4. **Look at the starting point.** If there is existing code, ask the participant to copy the relevant part into `project/src/`, and read it. Confirm that the data are in `project/data/` or can be read from where they are.
-5. **Draft the outline** with the headings below. Use 2 to 4 steps.
+5. **Ask about ideas from other fields**, only if `project/ideas-from-other-fields.md` exists. Read it, then ask: does any of these ideas change your outline? Don't recommend one. "None" is a good answer. At most one goes in, as a later step or a comparison, with its smallest test as the check. Step 1 and the known answer stay as they are.
+6. **Draft the outline** with the headings below. Use 2 to 4 steps.
    - Step 1 must produce the first visible result, within one loop.
    - Each step must be checkable by itself.
    - Leave out personal details and the parts of the brief about skills, help wanted, and the bigger version. The outline may become public.
-6. **Stop.** Show the outline. Point out its weakest assumption, and ask what to change. Revise until the participant approves it explicitly, then record their approval.
-7. Create `project/steps/step-1/`, update `state/HANDOFF.md`, and go to `2-plan.md`.
+7. **Stop.** Show the outline. Point out its weakest assumption, and ask what to change. Revise until the participant approves it explicitly, then record their approval.
+8. Create `project/steps/step-1/`, update `state/HANDOFF.md`, and go to `2-plan.md`.
 
 ## Headings of `project/outline.md`
 

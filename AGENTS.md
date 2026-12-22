@@ -11,6 +11,7 @@ This repository is a scientist's workspace for writing and checking scientific c
 | Request | Read |
 |---|---|
 | Write the project brief, or register | `registration/CONTEXT.md` |
+| Look for ideas from other fields, before the workshop | `other-fields/CONTEXT.md` |
 | Work on the project: outline, plan, build, check, or continue | `work-loop/CONTEXT.md` |
 | Audit the code of a step | `work-loop/audit-code.md` |
 | Audit the logic of a step | `work-loop/audit-logic.md` |

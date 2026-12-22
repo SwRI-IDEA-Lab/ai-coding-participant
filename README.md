@@ -8,6 +8,7 @@ The kit is a set of plain text files. They tell your assistant what to read, wha
 
 1. **Set up:** follow [SETUP.md](SETUP.md) to prepare your assistant and make your own copy of this repository, about 30 minutes if you are starting from nothing.
 2. **Register your project:** follow [registration/README.md](registration/README.md), about 30 minutes. Your assistant interviews you and writes the one-page brief that you submit, `registration/my-brief.md`.
+3. **Optional, look for ideas elsewhere:** before the workshop, follow [other-fields/CONTEXT.md](other-fields/CONTEXT.md), about 45 minutes. Your assistant searches other sciences for solutions to problems shaped like yours.
 
 You can also attend without a project and follow the talks. In that case you don't need this kit.
 
@@ -16,6 +17,7 @@ You can also attend without a project and follow the talks. In that case you don
 | Folder | When you use it | What you get |
 |---|---|---|
 | [registration/](registration/) | Before the workshop | A one-page brief of your project |
+| [other-fields/](other-fields/) | Before the workshop, if you want to | At most three ideas from other sciences |
 | [work-loop/](work-loop/) | During the workshop | Checked, documented steps of your project |
 | [state/](state/) | During the workshop and after | A record of where your project stands |
 | [lightning-talk/](lightning-talk/) | The days before, if you signed up for a talk | One slide and notes for a 2-minute talk |
@@ -42,3 +44,7 @@ What you type or open in your assistant goes to the company that provides it. Le
 The workshop is organized by Andrés Muñoz-Jaramillo (Southwest Research Institute) and Lisa Knowles (Johns Hopkins Applied Physics Laboratory).
 
 See [CREDITS.md](CREDITS.md) for the work this kit builds on.
+
+## License
+
+The kit is under the [MIT license](LICENSE), except for the [icebreaker](proposal-synergy/01-icebreaker.md), which is under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). These licenses cover the kit, not the work you add in `project/`. Choose your own license for that before you share it.
