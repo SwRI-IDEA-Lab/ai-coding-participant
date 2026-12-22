@@ -44,3 +44,7 @@ What you type or open in your assistant goes to the company that provides it. Le
 The workshop is organized by Andrés Muñoz-Jaramillo (Southwest Research Institute) and Lisa Knowles (Johns Hopkins Applied Physics Laboratory).
 
 See [CREDITS.md](CREDITS.md) for the work this kit builds on.
+
+## License
+
+The kit is under the [MIT license](LICENSE), except for the [icebreaker](proposal-synergy/01-icebreaker.md), which is under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). These licenses cover the kit, not the work you add in `project/`. Choose your own license for that before you share it.
