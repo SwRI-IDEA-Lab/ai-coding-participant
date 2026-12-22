@@ -37,6 +37,8 @@ The files make the steps explicit, but they don't make the AI reliable. Assistan
 
 What you type or open in your assistant goes to the company that provides it. Leave out credentials, proprietary or export-controlled material, and anything you aren't ready to share.
 
-## Credits
+## Organizers and credits
 
-Created by Andrés Muñoz-Jaramillo. See [CREDITS.md](CREDITS.md) for the work this kit builds on.
+The workshop is organized by Andrés Muñoz-Jaramillo (Southwest Research Institute) and Lisa Knowles (Johns Hopkins Applied Physics Laboratory).
+
+See [CREDITS.md](CREDITS.md) for the work this kit builds on.
