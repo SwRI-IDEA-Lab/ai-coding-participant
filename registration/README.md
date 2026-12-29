@@ -35,7 +35,7 @@ Your hands-on registration is complete only when we receive your brief.
 
 Registration closes on `[DATE]`. Only complete registrations, including the brief, count as hands-on. You can also attend without a project and follow the talks.
 
-**Optional, once your brief is in:** see how other sciences solve problems shaped like yours. This takes real effort: at least 45 minutes of focused thinking, writing, and reading that your assistant can't do for you. If you're up for it, follow [other-fields/CONTEXT.md](../other-fields/CONTEXT.md).
+**Optional, once your brief is in:** see how other sciences solve problems shaped like yours. This takes real effort: at least 45 minutes of focused thinking, writing, and reading. Your assistant helps, but you get out what you put in. If you're up for it, follow [other-fields/CONTEXT.md](../other-fields/CONTEXT.md).
 
 ## Who reads your brief
 

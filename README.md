@@ -8,7 +8,7 @@ The kit is a set of plain text files. They tell your assistant what to read, wha
 
 1. **Set up:** follow [SETUP.md](SETUP.md) to prepare your assistant and make your own copy of this repository, about 30 minutes if you are starting from nothing.
 2. **Register your project:** follow [registration/README.md](registration/README.md), about 30 minutes. Your assistant interviews you and writes the one-page brief that you submit, `registration/my-brief.md`.
-3. **Optional, look for ideas elsewhere:** before the workshop, follow [other-fields/CONTEXT.md](other-fields/CONTEXT.md), at least 45 minutes of focused work. Your assistant searches other sciences for solutions to problems shaped like yours, but the thinking, writing, and judging are yours.
+3. **Optional, look for ideas elsewhere:** before the workshop, follow [other-fields/CONTEXT.md](other-fields/CONTEXT.md), at least 45 minutes of focused work. Your assistant searches other sciences for solutions to problems shaped like yours, and you do most of the thinking, writing, and judging.
 
 You can also attend without a project and follow the talks. In that case you don't need this kit.
 
