@@ -11,9 +11,10 @@
 
 ## Steps
 
-1. **Read the brief.** Git ignores it, so an online session may not see it. If it's missing, ask the participant to paste it. If they never wrote one, ask for the goal, the data, the known answer, the first visible result, and the computer, one at a time.
+1. **Read the brief.** Git ignores it, so an online session may not see it. If it's missing, ask the participant to paste it. If they never wrote one, ask for the goal, the data, the known answer, and the first visible result, one at a time.
 2. **Ask first, one question at a time:**
    - What has changed since you wrote the brief?
+   - Which machine will run your code, and how much AI usage do you have left today? (The brief doesn't record either.)
    - If only one thing works by the end of the day, what should it be?
    - What is most likely to go wrong?
 3. **Test the known answer.** Ask whether it could still come out right if the code were wrong. If so, help the participant find a stricter one. If there is none, plan a test on synthetic data with a known input.
@@ -37,7 +38,7 @@
 ## Known answer
 [The value, its source, and how close is close enough]
 ## Limits
-[Computer, time, and AI usage, from the brief]
+[The machine that runs the code, time, and AI usage, from the participant's answers]
 ## Steps
 | Step | What it adds | How it will be checked | Learning or production |
 ## Assumptions
