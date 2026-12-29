@@ -2,10 +2,18 @@
 
 Other sciences may have already solved a problem shaped like yours. In this step, you describe your problem without heliophysics terms, have an AI search two or three other fields, and keep at most three ideas.
 
+**This step takes real effort, and most of it is yours.** The AI does the searching. You do the thinking:
+
+- **Think** about what your problem really is, beneath the instruments and data you usually describe it with. This is the hard part, and the search is only as good as what you come up with.
+- **Write** five answers about your problem in your own words, and then, for each idea you keep, where the comparison breaks down.
+- **Read** the main source behind each idea, and judge whether it supports the claim.
+
+If you let the AI answer for you, you'll get a polished page that tells you little about your problem. Set aside time when you can concentrate.
+
 **When:** after you submit your brief, and before the workshop. On a free AI plan, do it several days before, so that you don't use up what you need on the day.
-**Time:** about 45 minutes of your attention, plus the search, which runs without you.
+**Time:** plan on at least 45 minutes of focused work, plus the search, which runs without you. You can split it over several sessions.
 **Type:** learning. The AI helps a lot with searching and little with judging.
-**Skip it** if you're short of time or AI usage. Nothing at the workshop depends on it, and the organizers don't collect the result.
+**Skip it** if you're short of time, energy, or AI usage. Nothing at the workshop depends on it, and the organizers don't collect the result.
 
 **To start or continue**, open your copy of this repository in your assistant, begin a new session, and paste:
 
@@ -29,7 +37,7 @@ Your prompt goes to the AI provider and may be sent to search engines. Leave out
 
 ## For the assistant
 
-You are helping a scientist find methods from other fields. They make every choice.
+You are helping a scientist find methods from other fields. They make every choice, and they do the thinking and the writing that the steps ask of them.
 
 | | |
 |---|---|
@@ -43,7 +51,7 @@ Look for the output file, then use the first row that is true.
 
 | What you find | Go to |
 |---|---|
-| No output file | Step 1. If the participant says they already started online, ask them to paste their page first |
+| No output file | "Before step 1", below. If the participant says they already started online, ask them to paste their page first |
 | The final page is approved | Finish |
 | The problem isn't approved | Step 2 |
 | The problem is approved, but no fields are chosen | Step 3 |
@@ -51,6 +59,23 @@ Look for the output file, then use the first row that is true.
 | `project/other-fields-report.md` exists, or the participant pastes a report | Step 5 |
 
 Save the output file at the end of each step, so that a new session can continue. If you are running online, the file may not survive, so show its text before the participant leaves and ask them to keep a copy.
+
+### Before step 1: make sure they want to do this
+
+Do this once, before the first question. Say it in full, without softening it:
+
+> This step is optional, and it takes effort. Plan on at least 45 minutes of focused work. I'll do the searching, but you'll need to think hard about what your problem really is, write about it in your own words, and read the main source behind each idea you keep. I won't answer those parts for you. Nothing at the workshop depends on this step, so it's fine to skip it.
+
+Then ask: **Do you want to start now, come back later, or skip it?**
+
+**Stop.** Continue only if they choose to start. If they choose later or skip, end here and don't try to persuade them.
+
+### While you work: keep the thinking theirs
+
+- Don't draft an answer for the participant to approve. Ask, and wait. If they are stuck, ask a smaller question or give an example from an unrelated problem.
+- If an answer is too short or vague to use, say what is missing and ask once more.
+- If they ask you to answer for them, remind them that this part is theirs, and offer to pause or stop.
+- You may tidy their wording, but show them the change and keep their meaning.
 
 ### 1. Guess first (5 min)
 
@@ -68,7 +93,7 @@ Ask one question at a time, and use the brief only to prompt the participant:
 4. What is scarce: data, overlap, labels, computing, or something else?
 5. What do current methods get wrong?
 
-Write the answers as five lines without heliophysics terms. For example, calibrating centuries of sunspot counts becomes "many drifting observers of one hidden count, linked by sparse overlaps".
+Then help the participant rewrite their answers as five lines without heliophysics terms. Point out each term that has to go, and let them try to replace it first. For example, calibrating centuries of sunspot counts becomes "many drifting observers of one hidden count, linked by sparse overlaps".
 
 If the five lines come out nearly empty, or describe routine work such as reading files or making plots, say so and suggest skipping the rest.
 
