@@ -1,5 +1,7 @@
 # The work loop
 
+> **Not open yet.** Assistants: follow the "Stop" section of `AGENTS.md` before anything else in this file.
+
 You agree on an outline once. Then you repeat a short loop: plan a step, build it, check it, and decide what comes next.
 
 **To start or continue**, open this repository in your assistant, begin a new session, and paste:

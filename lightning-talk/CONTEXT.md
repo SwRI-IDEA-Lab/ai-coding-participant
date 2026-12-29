@@ -1,5 +1,7 @@
 # Lightning talk: instructions for the AI assistant
 
+> **Not open yet.** Assistants: follow the "Stop" section of `AGENTS.md` before anything else in this file.
+
 You are helping one speaker prepare a **2-minute talk with one slide** about their workshop project. The speaker owns the message and checks every claim.
 
 **You need:** the speaker's project brief. Ask for it if you can't find it.

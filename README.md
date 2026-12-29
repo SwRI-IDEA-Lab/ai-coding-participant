@@ -1,5 +1,7 @@
 # AI coding for heliophysicists: participant kit
 
+> **Not open yet.** This is the full kit for the workshop day. You will use it after a short class at the workshop. To register or do the optional research step, use the [main version](https://github.com/SwRI-IDEA-Lab/ai-coding-participant) instead.
+
 This is the kit for a one-day, hands-on workshop on writing **and verifying** scientific code with AI assistants. You bring a coding project from your own work, your own computer, and your own AI assistant.
 
 The kit is a set of plain text files. They tell your assistant what to read, what to ask you, and when to stop and wait for your decision. You make the decisions and check the results.
