@@ -39,7 +39,7 @@ Start by telling the participant, in three sentences or fewer, what you will pro
 
 **3.1** Which data do you need, and roughly how big are they?
 
-**3.2** Are they already on the computer you'll use?
+**3.2** Are they already on the machine where your code will run?
 
 **3.3** Are you allowed to use them with an AI assistant?
 
@@ -51,19 +51,29 @@ If the answer to 3.3 is no or unsure, suggest public or synthetic data and let t
 
 If the participant is stuck, name these kinds of checks: a published value, a limiting case, synthetic data with a known input, or a conservation law. The participant chooses one and supplies the specifics. A plot that "looks right" isn't enough. If the project is exploratory and has no known answer, ask what signal they could plant in synthetic data and try to recover.
 
-### 5. Computer
+### 5. Where your code runs
 
-**5.1** Is this the computer you'll use at the workshop?
+This step is about the machine that does the computing. It may not be the one the participant types on: many people use a laptop to reach a remote server. Keep the two apart, and record only the machine that runs the code.
 
-If it is, and you are running on it:
+**5.1** Where will your project's code run: on the computer in front of you, or on another machine, such as a remote server, a cluster, or a cloud service?
 
-**5.2** May I read its operating system, CPU cores, memory, GPU, and free disk space?
+Work out whether you are running on that same machine. You may be on the participant's laptop, on the server itself, or in an online session. If you can't tell, ask. If you are on the machine that will run the code:
 
-Show what you found and ask the participant to confirm it. Otherwise, or if they say no:
+**5.2** May I read this machine's operating system, CPU cores, memory, GPU, and free disk space?
 
-**5.3** What are its operating system, CPU cores, memory, GPU, and free disk space?
+Show what you found and ask the participant to confirm it. If you are on a different machine, or if they say no, don't read anything:
 
-Never report the hardware of an online session as the participant's own.
+**5.3** What operating system, CPU cores, memory, GPU, and free disk space does the machine that runs your code have?
+
+On a shared machine, ask for the share the participant can normally use, and record that instead of the total. Record the hardware of an online session only if the project's code will run in that session.
+
+If the code runs on a machine they connect to over a network:
+
+**5.4** How will your assistant work with that machine: running on it, connecting to it, or with you running the code and pasting the results? Are you allowed to use an AI assistant there?
+
+**5.5** Have you tested the connection from outside your usual network? What could you run on the computer in front of you if the connection fails?
+
+Never ask for passwords, keys, or server addresses.
 
 ### 6. AI setup
 

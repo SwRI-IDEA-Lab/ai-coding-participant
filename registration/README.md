@@ -9,7 +9,7 @@ You will leave this folder with a one-page project brief, `my-brief.md`. You nee
 - If you haven't set up your computer yet, follow [SETUP.md](../SETUP.md) first.
 - An AI assistant that can read and write files: Antigravity, Claude Code, Codex, or a Copilot online session. An editor such as VS Code, Cursor, or PyCharm is strongly recommended.
 - Your own copy of this repository, open in your assistant.
-- The computer you will use at the workshop, if possible.
+- Access to the machine where your code will run, if possible. It may be your own computer, or a server you connect to from it.
 - A rough idea of a coding project from your own work. It should show progress in about 6 hours. It doesn't have to be finished in that time.
 
 We strongly recommend a paid AI plan. With a free plan, you will likely run out of usage and be unable to continue. You can still register, but you will be asked to confirm that you understand this.

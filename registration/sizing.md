@@ -14,11 +14,14 @@ The numbers are starting estimates. Treat them as guidance, and tell the partici
 
 The first visible result must come from the first loop and be reachable in the first 90 minutes of loop time.
 
-## Computer: how big can each run be?
+## The machine that runs the code: how big can each run be?
 
-- One full run finishes in 10 minutes or less on the participant's computer.
-- The working data fit in half of the memory.
-- All data and software are downloaded before the workshop. Don't rely on the venue's network.
+Apply these limits to the machine that runs the code, not to the one the participant types on.
+
+- One full run finishes in 10 minutes or less.
+- The working data fit in half of the memory the participant can use.
+- All data and software are on that machine before the workshop. Don't plan on large downloads during the day.
+- If that machine is remote, the connection is tested beforehand, and a small case can run on the computer in front of the participant if the connection fails. If either is missing, list it under "Unknowns and risks".
 - Count a GPU only if the participant has already run code on it.
 - Count a cluster only if jobs start without a long wait.
 
@@ -51,4 +54,4 @@ Never cut the check against a known answer.
 
 - `fits`: within all limits as first described
 - `fits-after-cuts`: within all limits after the participant's cuts
-- `needs-help`: still over a limit, data not available, or no known answer found
+- `needs-help`: still over a limit, data not available, no known answer found, or an AI assistant isn't allowed on the machine that runs the code

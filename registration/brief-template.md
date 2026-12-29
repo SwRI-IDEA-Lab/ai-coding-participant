@@ -11,7 +11,9 @@ ai_plan:                 # plan name, as the participant gives it
 free_plan_acknowledged:  # yes | no | not-applicable
 ai_capacity:             # high | standard | low | unknown
 editor:
-os:
+runs_on:                 # this-computer | other-computer | remote-server | cluster | cloud | assistant-online-session
+remote_access:           # tested | untested | not-applicable
+os:                      # this and the next four describe the machine that runs the code
 cpu_cores:
 memory_gb:
 gpu:                     # none, or model and memory
