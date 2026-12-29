@@ -123,14 +123,14 @@ Then explain the operator:
 
 **10.3** Could you be the operator for your team?
 
-If they ask for more detail, answer from `proposal-synergy/CONTEXT.md`. If their `ai_capacity` is `low`, skip the operator explanation and 10.3, and record `join`.
+If they ask for more detail, say that the organizers will explain the rest at the workshop. If their `ai_capacity` is `low`, skip the operator explanation and 10.3, and record `join`.
 
 ### 11. Read-back
 1. Ask **11.1**: Without looking at my notes, how would you explain your project in two or three sentences? If this differs from your notes, ask which version is right.
 2. Fill in the template and show the full draft.
 3. Ask **11.2**: What should I correct, or do you approve this brief? Repeat until the participant approves it explicitly.
 4. Save the file, and show the final text in the chat so that they can keep a copy.
-5. Tell them to follow "Submit it" in `registration/README.md`.
+5. Tell them to follow "Submit it" in `registration/README.md`, then stop. Don't offer to start the project. The work loops in the brief are for the workshop.
 
 ## Definition of done
 
