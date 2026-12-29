@@ -54,9 +54,9 @@ Open the repository's folder in your assistant, start a new session, and paste:
 
 > Don't change any files. List the folders in this repository. Then read `registration/CONTEXT.md` and tell me, in one sentence, which file it asks you to write.
 
-It passes if it lists `other-fields` and `registration`, and names `registration/my-brief.md`. If it can't see the files, check that you opened the repository's folder and not a single file.
+It passes if it lists `lightning-talk`, `other-fields`, `proposal-synergy`, `registration`, `state`, and `work-loop`, and names `registration/my-brief.md`. If it can't see the files, check that you opened the repository's folder and not a single file.
 
-If you have never used this assistant for coding, spend an hour on something small from your own work before the workshop, in a separate folder. This kit's instructions tell the assistant not to start coding here yet. You will learn how quickly you reach your plan's limits, and the brief asks about that.
+If you have never used this assistant for coding, spend an hour on something small from your own work before the workshop. You will learn how quickly you reach your plan's limits, and the brief asks about that.
 
 ## 5. Write your brief
 
