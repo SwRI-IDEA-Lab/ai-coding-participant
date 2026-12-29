@@ -1,6 +1,6 @@
-# Register your project
+# Write your project brief
 
-You will leave this folder with a one-page project brief, `my-brief.md`. You need the brief to register as a hands-on participant.
+You will leave this folder with a one-page project brief, `my-brief.md`. It is the starting point for your work at the workshop, and you need it to join the proposal synergy session. Writing it is separate from registering for the workshop.
 
 **Time:** about 30 minutes. **Your job:** decide. **Your assistant's job:** ask, check the size, and write it down.
 
@@ -12,9 +12,9 @@ You will leave this folder with a one-page project brief, `my-brief.md`. You nee
 - Access to the machine where your code will run, if possible. It may be your own computer, or a server you connect to from it.
 - A rough idea of a coding project from your own work. It should show progress in about 6 hours. It doesn't have to be finished in that time.
 
-We strongly recommend a paid AI plan. With a free plan, you will likely run out of usage and be unable to continue. You can still register, but you will be asked to confirm that you understand this.
+We strongly recommend a paid AI plan. With a free plan, you will likely run out of usage and be unable to continue. You can still take part, but your assistant will ask you to confirm that you understand this.
 
-## Write your brief
+## Answer the questions
 
 1. Open your copy of this repository in your assistant and start a new session.
 2. Paste this:
@@ -26,20 +26,24 @@ We strongly recommend a paid AI plan. With a free plan, you will likely run out 
 
 If your assistant runs online, save the brief to your computer before you close the session. Online sessions may not keep it.
 
-## Submit it
+## Submit it, if you're joining the proposal synergy session
 
-1. Fill in the registration form: `[FORM 1 LINK]`. No Google account is needed.
-2. Send `my-brief.md`. When you submit the form, you will see a link for uploading it, which requires a Google sign-in. You can also email it to `[CONTACT ADDRESS]` from the address you registered with.
+The proposal synergy session is an optional exercise at the end of the workshop, in which three or four people look for a joint project that could become a proposal. **To take part, you must submit your brief.** We use the briefs to build the teams, so we can't place you without one.
 
-Your hands-on registration is complete only when we receive your brief.
+Send `my-brief.md` in one of these two ways:
 
-Registration closes on `[DATE]`. Only complete registrations, including the brief, count as hands-on. You can also attend without a project and follow the talks.
+- Upload it with [this form](https://forms.gle/xiQMvgeb2RmweXRaA), which needs a Google sign-in.
+- Email it to both <andres.munoz@swri.org> and <lisa.knowles@jhuapl.edu>.
 
-**Optional, once your brief is in:** see how other sciences solve problems shaped like yours. This takes real effort: at least 45 minutes of focused thinking, writing, and reading. Your assistant helps, but you get out what you put in. If you're up for it, follow [other-fields/CONTEXT.md](../other-fields/CONTEXT.md).
+**Not joining?** You don't need to submit anything. Keep your brief and bring it to the workshop.
+
+**Changed your mind?** Ask your assistant to go through step 9 of `registration/CONTEXT.md` with you and update your brief. Then submit it.
+
+**Optional, once your brief is written:** see how other sciences solve problems shaped like yours. This takes real effort: at least 45 minutes of focused thinking, writing, and reading. Your assistant helps, but you get out what you put in. If you're up for it, follow [other-fields/CONTEXT.md](../other-fields/CONTEXT.md).
 
 ## Who reads your brief
 
-The workshop organizers read it, with help from an AI assistant (Claude). They use it to check that your project fits the day and to suggest teams for the proposal synergy session, an optional exercise in which three or four people look for a joint project. If you join that exercise, your teammates see the summary you write for them.
+Only you, unless you submit it. If you do, the workshop organizers read it, with help from an AI assistant (Claude), to suggest teams for the proposal synergy session. Your teammates see the summary you write for them.
 
 Your answers also go to the company that provides your own AI assistant. Leave out anything confidential, proprietary, or export-controlled, and any unpublished idea you don't want to share.
 

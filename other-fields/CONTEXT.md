@@ -10,7 +10,7 @@ Other sciences may have already solved a problem shaped like yours. In this step
 
 If you get stuck, the assistant can draft an answer for you to correct. The more of the thinking you do yourself, the more useful the ideas will be, so set aside time when you can concentrate.
 
-**When:** after you submit your brief, and before the workshop. On a free AI plan, do it several days before, so that you don't use up what you need on the day.
+**When:** after you write your brief, and before the workshop. On a free AI plan, do it several days before, so that you don't use up what you need on the day.
 **Time:** plan on at least 45 minutes of focused work, plus the search, which runs without you. You can split it over several sessions.
 **Type:** learning. The AI helps a lot with searching and little with judging.
 **Skip it** if you're short of time, energy, or AI usage. Nothing at the workshop depends on it, and the organizers don't collect the result.

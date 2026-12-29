@@ -42,7 +42,7 @@ The copy is yours: you can save your work to it, and nothing you do there change
 
 **Working on your computer (recommended)?** Download your copy. In VS Code, open the Command Palette (`Ctrl+Shift+P`, or `Cmd+Shift+P` on a Mac), run **Git: Clone**, and choose your copy from the list. Sign in to GitHub if VS Code asks. Choose where to save it, then open the folder.
 
-**Where your work goes:** everything for your project goes in a folder named `project/` inside your copy. If you are extending existing code, copy the relevant part there. You don't need to do this to register.
+**Where your work goes:** everything for your project goes in a folder named `project/` inside your copy. If you are extending existing code, copy the relevant part there. You don't need to do this to write your brief.
 
 **At the workshop,** make a fresh copy the same way when the organizers tell you that the full kit is ready. Your first copy won't update itself. Bring your `my-brief.md` over to its `registration/` folder. If you did the optional step in `other-fields/`, bring `ideas-from-other-fields.md` over to its `project/` folder too, and create that folder if it isn't there.
 

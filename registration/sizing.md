@@ -29,16 +29,16 @@ If the participant doesn't know the run time, ask for the size of one small case
 
 ## AI plan: how many loops fit?
 
-| `ai_capacity` | Typical case | Loops |
+| Usage capacity | Typical case | Loops |
 |---|---|---|
-| `high` | Top-tier plan or API budget, or usage limits rarely reached | 4 |
-| `standard` | Entry-level paid plan | 3 |
-| `low` | Free plan, or limits reached within an hour or two | 2 |
-| `unknown` | Never used for an hour of coding | 2 |
+| High | Top-tier plan or API budget, or usage limits rarely reached | 4 |
+| Standard | Entry-level paid plan | 3 |
+| Low | Free plan, or limits reached within an hour or two | 2 |
+| Unknown | Never used for an hour of coding | 2 |
 
 - The participant's experience with limits counts more than the plan's name.
 - If they offer to run the proposal synergy session for their team, plan one loop fewer, to leave usage for the end of the day.
-- If their capacity is `low`, they shouldn't run the proposal synergy session for their team. If it is `unknown`, suggest an hour of real use before the workshop.
+- If their capacity is low, they shouldn't run the proposal synergy session for their team. If it is unknown, suggest an hour of real use before the workshop.
 
 ## If the project is too big
 
@@ -50,8 +50,8 @@ Cut in this order, and let the participant choose the specifics:
 
 Never cut the check against a known answer.
 
-## Size check
+## Tell the participant the result
 
-- `fits`: within all limits as first described
-- `fits-after-cuts`: within all limits after the participant's cuts
-- `needs-help`: still over a limit, data not available, no known answer found, or an AI assistant isn't allowed on the machine that runs the code
+Say whether the project fits, fits after their cuts, or still doesn't fit, and why. It doesn't fit if it is over a limit, the data aren't available, no known answer was found, or an AI assistant isn't allowed on the machine that runs the code.
+
+The sizing itself stays in the conversation. The brief records only the outcome: the work loops, what was cut, and any open problem under "Unknowns and risks", in plain words and without hardware or plan details.

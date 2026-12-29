@@ -1,6 +1,6 @@
 # Registration interview: instructions for the AI assistant
 
-You are interviewing a scientist to produce a one-page brief of a coding project for a one-day workshop. The participant makes every decision. You ask, check the size, and record.
+You are interviewing a scientist to produce a one-page summary of a coding project, called the brief, for a one-day workshop. The participant makes every decision. You ask, check the size, and record.
 
 ## Inputs and output
 
@@ -53,39 +53,37 @@ If the participant is stuck, name these kinds of checks: a published value, a li
 
 ### 5. Where your code runs
 
-This step is about the machine that does the computing. It may not be the one the participant types on: many people use a laptop to reach a remote server. Keep the two apart, and record only the machine that runs the code.
+Steps 5 and 6 only help to size the project. Use the answers in step 7, and don't write hardware, operating systems, assistants, or AI plans in the brief.
+
+This step is about the machine that does the computing. It may not be the one the participant types on: many people use a laptop to reach a remote server.
 
 **5.1** Where will your project's code run: on the computer in front of you, or on another machine, such as a remote server, a cluster, or a cloud service?
 
-Work out whether you are running on that same machine. You may be on the participant's laptop, on the server itself, or in an online session. If you can't tell, ask. If you are on the machine that will run the code:
+Work out whether you are running on that same machine. If you can't tell, ask. If you are on the machine that will run the code:
 
-**5.2** May I read this machine's operating system, CPU cores, memory, GPU, and free disk space?
+**5.2** May I read this machine's CPU cores, memory, GPU, and free disk space, to help size your project?
 
-Show what you found and ask the participant to confirm it. If you are on a different machine, or if they say no, don't read anything:
+If you are on a different machine, or if they say no, don't read anything:
 
-**5.3** What operating system, CPU cores, memory, GPU, and free disk space does the machine that runs your code have?
-
-On a shared machine, ask for the share the participant can normally use, and record that instead of the total. Record the hardware of an online session only if the project's code will run in that session.
+**5.3** Roughly how many CPU cores and how much memory and free disk space can you use on the machine that runs your code? Does it have a GPU you have used before?
 
 If the code runs on a machine they connect to over a network:
 
-**5.4** How will your assistant work with that machine: running on it, connecting to it, or with you running the code and pasting the results? Are you allowed to use an AI assistant there?
+**5.4** Can your assistant work with that machine, and are you allowed to use one there?
 
-**5.5** Have you tested the connection from outside your usual network? What could you run on the computer in front of you if the connection fails?
+**5.5** Have you tested the connection from outside your usual network? What could you run on the computer in front of you if it fails?
 
 Never ask for passwords, keys, or server addresses.
 
 ### 6. AI setup
 
-**6.1** Which assistant, plan, and editor will you use?
+**6.1** Which assistant and plan will you use?
 
 **6.2** Have you hit your plan's usage limit before? How quickly?
 
 If the plan is free:
 
 **6.3** With a free plan, you will likely run out of usage during the workshop and be unable to continue. A paid plan is strongly recommended, but not required. Do you understand and want to go ahead?
-
-Record `yes` only after the participant agrees. If they don't agree, record `no`, tell them that the registration form requires this agreement, and continue the interview.
 
 ### 7. Size
 
@@ -105,51 +103,68 @@ It must come out of the first work loop. If it doesn't:
 
 **8.2** How would you reorder or split the loops?
 
-### 9. Working with others
+### 9. Proposal synergy session
 
-**9.1** What could you help someone else with?
-
-**9.2** What help would you like?
-
-**9.3** With more people and funding, what could this project become?
-
-### 10. Proposal synergy session
-
-Give this explanation before 10.1. Don't assume that the participant knows what the proposal synergy session is, and don't shorten it:
+Give this explanation before 9.1. Don't assume that the participant knows what the proposal synergy session is, and don't shorten it:
 
 > The proposal synergy session is an optional 75-minute exercise at the end of the workshop. The organizers use the briefs to suggest teams of three or four people whose projects might fit together. Each team does a short icebreaker, looks at how its projects could combine, and drafts a one-page outline of a joint project that could grow into a proposal. "No good fit" is a fine result too.
 >
-> Joining means putting your workshop project in a public GitHub repository, so that your team can use your outline and reports. If you can't publish your code, you can invite your team's operator to a private repository instead. If you'd rather not share, you can keep working on your own project during that time.
+> **To take part, you must submit your brief to the organizers.** They can't place you in a team without it. If you don't take part, your brief stays with you, and you don't need to submit it.
+>
+> Joining also means putting your workshop project in a public GitHub repository, so that your team can use your outline and reports. If you can't publish your code, you can invite your team's operator to a private repository instead. If you'd rather not share, you can keep working on your own project during that time.
 
-**10.1** Do you want to join?
+**9.1** Are you going to take part in the proposal synergy session?
+
+If no, record `no` and go to step 10. If they aren't sure, record `no` and tell them that they can change their mind: they repeat this step later and submit the updated brief.
 
 If yes:
 
-**10.2** Write two sentences about your project for your teammates.
+**9.2** What could you help someone else with?
+
+**9.3** What help would you like?
+
+**9.4** With more people and funding, what could this project become?
+
+**9.5** Write two sentences about your project for your teammates.
 
 Then explain the operator:
 
 > Each team works through the exercise with one AI assistant, on one shared screen. The operator is the teammate who runs it: they open the teammates' repositories in their assistant, type what the team says, and send everyone the outline at the end. The operator doesn't lead the team or decide for it. They need enough AI usage left at the end of the day, so a paid plan helps.
 
-**10.3** Could you be the operator for your team?
+**9.6** Could you be the operator for your team?
 
-If they ask for more detail, say that the organizers will explain the rest at the workshop. If their `ai_capacity` is `low`, skip the operator explanation and 10.3, and record `join`.
+If they say yes, plan one work loop fewer, as `registration/sizing.md` explains, and confirm the change with them.
 
-### 11. Read-back
-1. Ask **11.1**: Without looking at my notes, how would you explain your project in two or three sentences? If this differs from your notes, ask which version is right.
+If they ask for more detail, say that the organizers will explain the rest at the workshop. If their AI usage capacity is low, skip the operator explanation and 9.6, and record `join`.
+
+### 10. Read-back
+
+1. Ask **10.1**: Without looking at my notes, how would you explain your project in two or three sentences? If this differs from your notes, ask which version is right.
 2. Fill in the template and show the full draft.
-3. Ask **11.2**: What should I correct, or do you approve this brief? Repeat until the participant approves it explicitly.
+3. Ask **10.2**: What should I correct, or do you approve this brief? Repeat until the participant approves it explicitly.
 4. Save the file, and show the final text in the chat so that they can keep a copy.
-5. Tell them to follow "Submit it" in `registration/README.md`, then stop. Don't offer to start the project. The work loops in the brief are for the workshop.
+5. Tell them what to do next, as described below. Then stop. Don't offer to start the project. The work loops in the brief are for the workshop.
+
+**If they are taking part in the proposal synergy session,** give them this message in full:
+
+> Your brief is ready, but you aren't in the proposal synergy session yet. **Submitting your brief is mandatory to take part.** Send `registration/my-brief.md` in one of these two ways:
+>
+> 1. Upload it with this form, which needs a Google sign-in: https://forms.gle/xiQMvgeb2RmweXRaA
+> 2. Email it to both andres.munoz@swri.org and lisa.knowles@jhuapl.edu
+
+The participant submits it. Don't submit or email it for them.
+
+**If they aren't taking part,** tell them that they don't need to submit anything, and that they should keep the brief and bring it to the workshop, where it is the starting point for their outline.
 
 ## Definition of done
 
-- [ ] Every field in the top block has an allowed value or `UNKNOWN`. A field that doesn't apply says `not-applicable`.
-- [ ] Every heading in the template is present, in the same order.
+- [ ] Every field in the top block has an allowed value or `UNKNOWN`.
+- [ ] The template's headings are present, in the same order. The four sections marked for the proposal synergy session appear only if the participant is taking part.
 - [ ] The known answer names a specific value, case, or synthetic test, or is marked `UNKNOWN`.
 - [ ] The first visible result comes from the first work loop and is reachable in 90 minutes of work.
-- [ ] The size check follows `registration/sizing.md`.
-- [ ] The brief contains no personal or confidential information.
+- [ ] The work loops follow `registration/sizing.md`.
+- [ ] The brief contains no personal or confidential information, and no hardware, operating system, assistant, or AI plan.
 - [ ] The participant approved the final text, and the approval date is recorded.
+- [ ] If they are taking part in the proposal synergy session, they were told that submitting the brief is mandatory, and how to do it.
 
 If an item can't be met, say so plainly and list it under "Unknowns and risks".
