@@ -28,8 +28,9 @@
 
 - **What it does:** [one sentence]
 - **Why it matches:** [the structure both problems share]
-- **Where the match breaks:** [in my own words]
-- **Source I opened:** [link, and where it supports the claim]
+- **Where the match breaks:** [in my own words, or marked "(AI draft)"]
+- **Main source:** [link, and where it supports the claim]
+- **Opened by:** [me, the assistant, or nobody yet]
 - **Not verified:** [claims that are derived or unchecked, or "none"]
 - **Smallest test:** [what would show whether this helps]
 

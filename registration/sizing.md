@@ -14,11 +14,14 @@ The numbers are starting estimates. Treat them as guidance, and tell the partici
 
 The first visible result must come from the first loop and be reachable in the first 90 minutes of loop time.
 
-## Computer: how big can each run be?
+## The machine that runs the code: how big can each run be?
 
-- One full run finishes in 10 minutes or less on the participant's computer.
-- The working data fit in half of the memory.
-- All data and software are downloaded before the workshop. Don't rely on the venue's network.
+Apply these limits to the machine that runs the code, not to the one the participant types on.
+
+- One full run finishes in 10 minutes or less.
+- The working data fit in half of the memory the participant can use.
+- All data and software are on that machine before the workshop. Don't plan on large downloads during the day.
+- If that machine is remote, the connection is tested beforehand, and a small case can run on the computer in front of the participant if the connection fails. If either is missing, list it under "Unknowns and risks".
 - Count a GPU only if the participant has already run code on it.
 - Count a cluster only if jobs start without a long wait.
 
@@ -26,16 +29,16 @@ If the participant doesn't know the run time, ask for the size of one small case
 
 ## AI plan: how many loops fit?
 
-| `ai_capacity` | Typical case | Loops |
+| Usage capacity | Typical case | Loops |
 |---|---|---|
-| `high` | Top-tier plan or API budget, or usage limits rarely reached | 4 |
-| `standard` | Entry-level paid plan | 3 |
-| `low` | Free plan, or limits reached within an hour or two | 2 |
-| `unknown` | Never used for an hour of coding | 2 |
+| High | Top-tier plan or API budget, or usage limits rarely reached | 4 |
+| Standard | Entry-level paid plan | 3 |
+| Low | Free plan, or limits reached within an hour or two | 2 |
+| Unknown | Never used for an hour of coding | 2 |
 
 - The participant's experience with limits counts more than the plan's name.
 - If they offer to run the proposal synergy session for their team, plan one loop fewer, to leave usage for the end of the day.
-- If their capacity is `low`, they shouldn't run the proposal synergy session for their team. If it is `unknown`, suggest an hour of real use before the workshop.
+- If their capacity is low, they shouldn't run the proposal synergy session for their team. If it is unknown, suggest an hour of real use before the workshop.
 
 ## If the project is too big
 
@@ -47,8 +50,8 @@ Cut in this order, and let the participant choose the specifics:
 
 Never cut the check against a known answer.
 
-## Size check
+## Tell the participant the result
 
-- `fits`: within all limits as first described
-- `fits-after-cuts`: within all limits after the participant's cuts
-- `needs-help`: still over a limit, data not available, or no known answer found
+Say whether the project fits, fits after their cuts, or still doesn't fit, and why. It doesn't fit if it is over a limit, the data aren't available, no known answer was found, or an AI assistant isn't allowed on the machine that runs the code.
+
+The sizing itself stays in the conversation. The brief records only the outcome: the work loops, what was cut, and any open problem under "Unknowns and risks", in plain words and without hardware or plan details.
