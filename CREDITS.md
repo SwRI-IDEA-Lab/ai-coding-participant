@@ -4,7 +4,7 @@ Created by **Andrés Muñoz-Jaramillo**. The text was drafted with the help of a
 
 ## License
 
-The kit is under the [MIT license](LICENSE), with one exception: [proposal-synergy/01-icebreaker.md](proposal-synergy/01-icebreaker.md) is under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), because it adapts material shared under that license. If you share a changed version of that file, keep the credits and the same license.
+The kit is under the [MIT license](LICENSE), with one exception: the icebreaker, which is added at the workshop, is under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), because it adapts material shared under that license. If you share a changed version of that file, keep the credits and the same license.
 
 ## Method
 
