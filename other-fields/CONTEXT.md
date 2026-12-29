@@ -137,8 +137,10 @@ Keeping no ideas is a valid result.
 Tell the participant:
 
 - To bring `project/ideas-from-other-fields.md` to the fresh copy they make for the workshop. If you are running online, they should also save it on their computer now.
-- That the first stage of the work loop will ask whether any of these ideas changes the outline.
+- That at the workshop, they will be asked whether any of these ideas changes their plan.
 - That this page, and the report if they keep it, become public if they make their copy public.
+
+Then stop. Don't start the outline, a plan, or any code, even if the participant has time left. That work begins at the workshop.
 
 ## Done when
 
