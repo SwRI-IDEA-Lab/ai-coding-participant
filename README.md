@@ -18,12 +18,10 @@ You can also attend without a project and follow the talks. In that case you don
 |---|---|---|
 | [registration/](registration/) | Before the workshop | A one-page brief of your project |
 | [other-fields/](other-fields/) | Before the workshop, if you want to | At most three ideas from other sciences |
-| [work-loop/](work-loop/) | During the workshop | Checked, documented steps of your project |
-| [state/](state/) | During the workshop and after | A record of where your project stands |
-| [lightning-talk/](lightning-talk/) | The days before, if you signed up for a talk | One slide and notes for a 2-minute talk |
-| [proposal-synergy/](proposal-synergy/) | In the afternoon, if you join a team | A one-page outline of a joint project |
 
-Your own work, including any existing code you bring, goes in a folder named `project/`.
+The rest of the kit is added at the workshop, after a short class on how to use it: the steps for planning, building, and checking your project, and the team exercise. Please don't ask your assistant to start the project before then. Deciding what to build, and how you will know it works, is part of what we practice together.
+
+At the workshop, your own work, including any existing code you bring, goes in a folder named `project/`.
 
 ## How it works
 
@@ -47,4 +45,4 @@ See [CREDITS.md](CREDITS.md) for the work this kit builds on.
 
 ## License
 
-The kit is under the [MIT license](LICENSE), except for the [icebreaker](proposal-synergy/01-icebreaker.md), which is under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). These licenses cover the kit, not the work you add in `project/`. Choose your own license for that before you share it.
+The kit is under the [MIT license](LICENSE), except for the icebreaker in the team exercise, added at the workshop, which is under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). These licenses cover the kit, not the work you add in `project/`. Choose your own license for that before you share it.
